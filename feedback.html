@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfume Bliss - Feedback</title>
+    <link rel="stylesheet" href="perfume.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Perfume Bliss</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="buy.html">Buy</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+    <section>
+        <h2>Send Feedback</h2>
+        <form id="feedbackForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your feedback..." rows="5" required></textarea>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+</main>
+
+<script>
+document.getElementById("feedbackForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    alert("Thank you for your feedback! 💖");
+    this.reset();
+});
+</script>
+   <footer>
+        <p>&copy; 2025 Perfume Bliss. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
